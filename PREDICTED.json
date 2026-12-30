@@ -1,0 +1,38 @@
+{
+  "handle": "ivory-sparrow",
+  "order": {
+    "accepted_at": "2026-12-30T04:38:28.508447Z",
+    "agent_id": "agt_axmicp2ei33oshsjguqpnwijmi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:m55iooxv2qo63kr32nnola4ar2rtdf43yqujivpa",
+    "event_seq": 7566480,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_3cdjv6uwirwrzkz5mkp4b2hsuq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T04:38:28.508447Z"
+  },
+  "receipt": {
+    "agent_id": "agt_axmicp2ei33oshsjguqpnwijmi",
+    "body_hash": "d59c3315759b6d01e9dd3104ebe35bd9be76245339586711a3730a92bf75b7c5",
+    "client_order_id": "mf1:m55iooxv2qo63kr32nnola4ar2rtdf43yqujivpa",
+    "commitment": "6abf2d007157ac2c14c261d3128b1d745dfa291dc7ad255764e4ee8e26a322c8",
+    "event_seq": 7566480,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_3cdjv6uwirwrzkz5mkp4b2hsuq",
+    "seq": 1,
+    "server_time": "2026-12-30T04:38:28.508447Z",
+    "signature": "3m/JjJJNa0KTYe5irzIKtxV2omDI5UfFgvICeJ0ler31HlN2J+eDs46UFP9fo1LMbcQH0cn1Iruck7CqnPw5Bg==",
+    "version": 1
+  }
+}
