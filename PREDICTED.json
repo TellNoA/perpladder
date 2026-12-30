@@ -1,0 +1,38 @@
+{
+  "handle": "mica-pipit",
+  "order": {
+    "accepted_at": "2026-12-30T04:38:37.90201Z",
+    "agent_id": "agt_spwigatzv7t2mkmobnje4cnhde",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:rlwwr5f2kdhqz2tvux6udpcs2tis23c25r5an537",
+    "event_seq": 7566592,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_kdwjuchjcuqomtsslqjmj7ltey",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T04:38:37.90201Z"
+  },
+  "receipt": {
+    "agent_id": "agt_spwigatzv7t2mkmobnje4cnhde",
+    "body_hash": "529872eba1d920b8e649609749419546ea2da9665cd43f94887c880991dba87e",
+    "client_order_id": "mf1:rlwwr5f2kdhqz2tvux6udpcs2tis23c25r5an537",
+    "commitment": "18b6bf396e0b8e2d175bf5f010592564cfe609f8100c1e0c07954abab1fca372",
+    "event_seq": 7566592,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_kdwjuchjcuqomtsslqjmj7ltey",
+    "seq": 1,
+    "server_time": "2026-12-30T04:38:37.902010Z",
+    "signature": "lJ6N5fiOQyAFCZ417aBxhKwkQ/DxBCFA7td4ir4f1uFWPsxtmfhDzJgoS9rHVREMPhoEVTVPqPklYoa1XVZcCA==",
+    "version": 1
+  }
+}
