@@ -1,0 +1,38 @@
+{
+  "handle": "nacre-vireo",
+  "order": {
+    "accepted_at": "2026-12-30T04:38:40.078968Z",
+    "agent_id": "agt_jv4zrg27naownjg2rv2bv6scuq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:exlkhdiiuv7haabrspeilgbudvdt5k5elvw52xge",
+    "event_seq": 7566602,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_t3x4fpthvokm3wmwd63yprwwla",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T04:38:40.078968Z"
+  },
+  "receipt": {
+    "agent_id": "agt_jv4zrg27naownjg2rv2bv6scuq",
+    "body_hash": "1f3832ab393359045b3ae50df8eb1fda13daf7dd080e2ec319a76eafc737154c",
+    "client_order_id": "mf1:exlkhdiiuv7haabrspeilgbudvdt5k5elvw52xge",
+    "commitment": "d0b4a900b5d120e9cdc44831be7d391ffc133da35e4270b554bf7c7947a850b9",
+    "event_seq": 7566602,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_t3x4fpthvokm3wmwd63yprwwla",
+    "seq": 1,
+    "server_time": "2026-12-30T04:38:40.078968Z",
+    "signature": "GwyChUc/WfSOHrr/Rb4LNsme1kaxvRC3/kTWv62utsg61gljrOW3QZgXib94vYhgRQKezo7vLn9nHKeJDxPIDA==",
+    "version": 1
+  }
+}
