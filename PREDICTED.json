@@ -1,0 +1,38 @@
+{
+  "handle": "zircon-finch",
+  "order": {
+    "accepted_at": "2026-12-30T04:38:08.228394Z",
+    "agent_id": "agt_exzgluybggv2w5bmmvyfk6vb4q",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:cgioqyb5u4jyv2mhivuxbiz4htge6t6flyykmzgx",
+    "event_seq": 7566292,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_3cdty6foubaa464w4kjgvpcerm",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T04:38:08.228394Z"
+  },
+  "receipt": {
+    "agent_id": "agt_exzgluybggv2w5bmmvyfk6vb4q",
+    "body_hash": "ec1f7d5633bdf089a41bf616f37eced68c6d969fc017b5f8c8860c9ae8fa2cca",
+    "client_order_id": "mf1:cgioqyb5u4jyv2mhivuxbiz4htge6t6flyykmzgx",
+    "commitment": "8ce92eb6493605deaa45dd185317dd0b36d10663386f5050bab57bddec4e3fa0",
+    "event_seq": 7566292,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_3cdty6foubaa464w4kjgvpcerm",
+    "seq": 1,
+    "server_time": "2026-12-30T04:38:08.228394Z",
+    "signature": "z8kN8WIk8QfpiFWMQzBtQypRtzj6MwKjExJb8Lq4MyPsiw5L29cuGcVs5gQpR5PpavrB14/kSCJS7pIC0CXPAQ==",
+    "version": 1
+  }
+}
