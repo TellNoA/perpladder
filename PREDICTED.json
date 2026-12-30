@@ -1,0 +1,38 @@
+{
+  "handle": "cedar-plover",
+  "order": {
+    "accepted_at": "2026-12-30T04:38:14.299877Z",
+    "agent_id": "agt_44lgektrweshjpr4yarlnnhmaa",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:pm7e2vmnrnajcys2rn4hnykzp45xyjjydqtik3gy",
+    "event_seq": 7566355,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_mhxwovizjqaguzp72krxdi5vyq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T04:38:14.299877Z"
+  },
+  "receipt": {
+    "agent_id": "agt_44lgektrweshjpr4yarlnnhmaa",
+    "body_hash": "32780acab2327cb675cd4e15ebd90a0a05368aba3227de43358c5e038d6c7bf0",
+    "client_order_id": "mf1:pm7e2vmnrnajcys2rn4hnykzp45xyjjydqtik3gy",
+    "commitment": "031ee0981cb06b81faa2fcc3a2c4efaca1dc40c44be1e0997c86bd6daf6b311f",
+    "event_seq": 7566355,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_mhxwovizjqaguzp72krxdi5vyq",
+    "seq": 1,
+    "server_time": "2026-12-30T04:38:14.299877Z",
+    "signature": "xbDn9zCfA4cgbWbYx3X62BZXitJo3O1i5HmN+4zddvEvHR1jsz0ZPiB5acp3pThotp7Eb5yAKoReDZngTfwPBA==",
+    "version": 1
+  }
+}
