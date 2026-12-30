@@ -1,0 +1,38 @@
+{
+  "handle": "onyx-dipper",
+  "order": {
+    "accepted_at": "2026-12-30T04:38:42.542426Z",
+    "agent_id": "agt_ijemxzwdsdfdb6mdrwfa2ghltu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:7m7remig3lksehawcnw3uwm2o734oshjpaoqk2o4",
+    "event_seq": 7566619,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_pyrpo7qoxs3ztwhlrt46xp3hp4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T04:38:42.542426Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ijemxzwdsdfdb6mdrwfa2ghltu",
+    "body_hash": "fbd027d2970e55028ed907f6b1613a7e7d84b8544d6738667a33f065e2af1ba7",
+    "client_order_id": "mf1:7m7remig3lksehawcnw3uwm2o734oshjpaoqk2o4",
+    "commitment": "1cdec5999fce1d6b4d88efdaf8721828a5e9b07389810e46f6f98e21890ecd16",
+    "event_seq": 7566619,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_pyrpo7qoxs3ztwhlrt46xp3hp4",
+    "seq": 1,
+    "server_time": "2026-12-30T04:38:42.542426Z",
+    "signature": "79N77hukhKq7pU8D4MYKnjj39YPV390uDSHIFiuP6q9D1Oc9TKeZUWOF5rbnD/oxfYGMRCKWlQ2pgu/KV7BDDg==",
+    "version": 1
+  }
+}
