@@ -1,0 +1,22 @@
+[
+  {"name": "Zircon Finch", "symbol": "ZEC-PERP.HYPERLIQUID", "side": "long", "gross": 4.8},
+  {"name": "Basalt Wren", "symbol": "ZEC-PERP.HYPERLIQUID", "side": "short", "gross": 4.8},
+  {"name": "Cedar Plover", "symbol": "NEAR-PERP.HYPERLIQUID", "side": "long", "gross": 4.8},
+  {"name": "Dune Swift", "symbol": "NEAR-PERP.HYPERLIQUID", "side": "short", "gross": 4.8},
+  {"name": "Ember Heron", "symbol": "ETH-PERP.HYPERLIQUID", "side": "long", "gross": 4.5},
+  {"name": "Flint Lark", "symbol": "ETH-PERP.HYPERLIQUID", "side": "short", "gross": 4.5},
+  {"name": "Garnet Otter", "symbol": "BTC-PERP.HYPERLIQUID", "side": "long", "gross": 4.5},
+  {"name": "Hazel Kestrel", "symbol": "BTC-PERP.HYPERLIQUID", "side": "short", "gross": 4.5},
+  {"name": "Ivory Sparrow", "symbol": "HYPE-PERP.HYPERLIQUID", "side": "long", "gross": 4.5},
+  {"name": "Jasper Curlew", "symbol": "HYPE-PERP.HYPERLIQUID", "side": "short", "gross": 4.5},
+  {"name": "Kelp Tern", "symbol": "SOL-PERP.HYPERLIQUID", "side": "long", "gross": 4.5},
+  {"name": "Lichen Martin", "symbol": "SOL-PERP.HYPERLIQUID", "side": "short", "gross": 4.5},
+  {"name": "Mica Pipit", "symbol": "XRP-PERP.HYPERLIQUID", "side": "long", "gross": 4.0},
+  {"name": "Nacre Vireo", "symbol": "XRP-PERP.HYPERLIQUID", "side": "short", "gross": 4.0},
+  {"name": "Onyx Dipper", "symbol": "DOGE-PERP.HYPERLIQUID", "side": "long", "gross": 4.0},
+  {"name": "Pearl Gannet", "symbol": "DOGE-PERP.HYPERLIQUID", "side": "short", "gross": 4.0},
+  {"name": "Quartz Sandpiper", "symbol": "UNI-PERP.HYPERLIQUID", "side": "long", "gross": 4.0},
+  {"name": "Ripple Fulmar", "symbol": "UNI-PERP.HYPERLIQUID", "side": "short", "gross": 4.0},
+  {"name": "Slate Petrel", "symbol": "AAVE-PERP.HYPERLIQUID", "side": "long", "gross": 4.0},
+  {"name": "Topaz Osprey", "symbol": "AAVE-PERP.HYPERLIQUID", "side": "short", "gross": 4.0}
+]
